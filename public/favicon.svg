@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path 
+    d="M15 45 L30 15 L45 35 Q50 35 55 35 L70 15 L85 45 Q90 70 50 85 Q10 70 15 45" 
+    fill="none" 
+    stroke="#e11d48" 
+    stroke-width="8" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+  />
+  <!-- Whiskers Left -->
+  <line x1="25" y1="55" x2="5" y2="52" stroke="#e11d48" stroke-width="4" stroke-linecap="round" />
+  <line x1="25" y1="62" x2="5" y2="65" stroke="#e11d48" stroke-width="4" stroke-linecap="round" />
+  <!-- Whiskers Right -->
+  <line x1="75" y1="55" x2="95" y2="52" stroke="#e11d48" stroke-width="4" stroke-linecap="round" />
+  <line x1="75" y1="62" x2="95" y2="65" stroke="#e11d48" stroke-width="4" stroke-linecap="round" />
+</svg>

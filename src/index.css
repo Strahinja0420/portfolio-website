@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'BlockBlueprint';
+    src: url('./assets/fonts/BlockBlueprint.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@theme {
+    --color-obsidian: #280905;
+    --color-garnet: #740A03;
+    --color-ruby: #C3110C;
+    --color-ember: #E6501B;
+
+    --color-background: #3f0e08;
+
+    --font-main-text: "BlockBlueprint", sans-serif;
+}
+
+
+/* Global scrollbar hiding if needed on body/html */
+html,
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* Horizontal Split (Left and Right) */
+.split-color {
+    background: linear-gradient(to right, #E6501B 50%, #C3110C 50%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Vertical Split (Top and Bottom) - Use this if you prefer the previous look */
+.split-color-v {
+    background: linear-gradient(to bottom, #E6501B 50%, #C3110C 50%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.text3d {
+    text-shadow:
+        /* Darker edge to make the face pop */
+        -1px 1px 0px #1a0200,
+        -2px 2px 0px #1a0200,
+        /* Gradient Tail */
+        -3px 3px 0px #E6501B,
+        -4px 4px 0px #de401a,
+        -5px 5px 0px #C3110C,
+        -6px 6px 0px #af0f0a,
+        -7px 7px 0px #9b0d08,
+        -8px 8px 0px #880b05,
+        -9px 9px 0px #7b0a04,
+        -10px 10px 0px #740A03,
+        -11px 11px 0px #610a03,
+        -12px 12px 0px #4e0903,
+        -13px 13px 0px #3b0904,
+        -14px 14px 0px #280905,
+        -15px 15px 0px #1c0603,
+        -16px 16px 0px #100302,
+        -17px 17px 0px #080101,
+        -18px 18px 0px #000000,
+        -19px 19px 0px #000000,
+        -20px 20px 0px #000000,
+        -21px 21px 30px rgba(0, 0, 0, 0.7);
+}
